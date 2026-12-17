@@ -1,0 +1,13 @@
+import java.util.Scanner;
+public class If_Statement {
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter your Age: ");
+        int age = sc.nextInt();
+        if (age >= 18){
+            System.out.println("Your are Eligible for voting.");
+        }
+
+        sc.close();
+    }
+}
